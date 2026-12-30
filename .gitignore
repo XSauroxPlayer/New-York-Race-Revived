@@ -1,0 +1,12 @@
+# the game and everything made from it
+/iso/
+/extracted/
+/decomp/
+/game/
+/dist/
+/scratch/
+
+# build output
+build/
+__pycache__/
+*.pyc
